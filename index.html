@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: rgba(215, 214, 214, 0.062);}
+
+h1{ color: blue;
+    text-align: center;}
+
+h4{ color: rgb(173, 55, 0);
+    text-align: center;}
+
+h3{
+    color: rgb(173, 55, 0);
+    text-align: center;
+}
+
+h3 > a {
+        color: green;
+}
+
+.table{border: 1px solid;
+        background-color: white;
+}
+       
+
+#tableh2{ color: green;
+        text-align: center;
+}
+
+.form{ border: 1px solid;
+       margin-right: 80%;
+       text-align: center; 
+        background-color: white;
+}
+
+#formh2{
+         color: green;
+        text-align: center;
+}
+
+.submit{background-color: blue;
+        color: white;
+    }
+
+.align{text-align: center;
+color: green;}
+    </style>
+</head>
+<body>
+        <h1>Welcome to My First Web Page</h1>
+        <h4>This is a simple HTML & CSS mini project for beginners.</h4>
+        <h3>Visit <a href="https:www.google.com">Google</a> for more info.</h3>
+
+        <h2 id="tableh2">Student Information</h2>
+    <table class="table">
+        
+        <thead>
+            <tr>
+                <th>Names</th>
+                <th>Course</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th>ALi</th>
+                <th rowspan="2">10</th>
+                <th>85</th>
+            </tr>
+
+            <tr>
+                <th>Sara</th>
+                
+                <th>90</th>
+            </tr>
+
+            <tr>
+                <th>Abbas</th>
+                <th colspan="2">8</th>
+            </tr>
+        </tbody>
+</table>
+
+<h2 id="formh2">Contact Form</h2>
+    <form class="form">
+        
+
+        <label>Name</label> <br>
+        <input type="text" id="name" name="fullname" placeholder="enter your name"> <br><br>
+
+        <label>Email</label> <br>
+        <input type="text" id="email" name="email"  placeholder="insert your email"><br><br>
+
+            <!-- Textarea -->
+    <label for="message">Message</label><br>
+    <textarea id="message" name="message"  placeholder="insert your message"></textarea><br><br>
+
+ 
+        <input type="submit" class="submit" value="Submit">
+
+    </form>
+
+    <footer class="align">
+        <h2>I am Saqib Ali, I am a web developer</h2>
+    </footer>
+
+
+</body>
+</html>
